@@ -1,0 +1,19 @@
+name: Relatar problema
+description: Erro na interface, exemplo ou documentação
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Descrição e passos para reproduzir
+      description: Informe o laboratório, linguagem e modo simulado ou real. Não inclua credenciais.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Resultado esperado e observado
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Ambiente (navegador, SO, runtime e versão)

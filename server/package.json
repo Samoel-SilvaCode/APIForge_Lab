@@ -1,0 +1,1 @@
+{"name":"apiforge-reference-server","version":"1.0.0","private":true,"scripts":{"start":"node index.cjs"},"dependencies":{"graphql":"^16.11.0","ws":"^8.18.0","fast-xml-parser":"^5.2.5"}}

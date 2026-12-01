@@ -1,0 +1,25 @@
+{
+  "name": "apiforge-lab",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Laboratório open source de engenharia de APIs em português",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node dev-server.cjs",
+    "build": "node scripts/build.cjs",
+    "build:css": "sass scss/main.scss assets/css/main.css --style=compressed --no-source-map",
+    "check": "node --check assets/js/content.js && node --check assets/js/rest-examples.js && node --check assets/js/app.js && node --check assets/js/academy.js && node --check dev-server.cjs && node --check server/index.cjs && node --check scripts/build.cjs && node --check backend/demo.cjs && node --check api/index.mjs && node --check api/ws.mjs",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "sass": "^1.89.0"
+  },
+  "dependencies": {
+    "graphql": "^16.12.0",
+    "saxes": "^6.0.0",
+    "ws": "^8.18.3"
+  }
+}

@@ -1,0 +1,14 @@
+name: Sugerir melhoria
+description: Propor conteúdo, exemplo ou ferramenta
+title: "[Melhoria] "
+body:
+  - type: textarea
+    attributes:
+      label: Problema que deseja resolver
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Solução sugerida e critérios de aceite
+    validations:
+      required: true
